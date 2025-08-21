@@ -1,0 +1,6 @@
+.favicon {
+    border-radius: 50%;
+    width: 50px;
+    height: 30px;
+    transition: all 0.5s;
+}
