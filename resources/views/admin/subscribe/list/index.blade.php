@@ -9,7 +9,7 @@
             <!-- Layout container -->
             <div class="layout-page">
                 <!-- Navbar -->
-                @include('layouts._includes.dashboard.NavbarSimple')
+                @include('layouts._includes.dashboard.NavbarMessage')
                 <!-- / Navbar -->
                 <div class="container justify-content-center mt-2 mb-5">
                     <div class="flex-grow-1 container-p-y">

@@ -2,8 +2,10 @@
 
 use Illuminate\Support\Facades\Route;
 
-/* SITE */
+Route::resource('customers','CustomerController');
+Route::get('customers/{id}/edit/','CustomerController@edit');
 
+/* SITE */
 route::get('/', ['as' => 'site.home', 'uses' => 'Site\HomeController@index']);
 
 /* ABOUT */
@@ -27,7 +29,7 @@ Route::get('/galeria-de-videos/{name}', ['as' => 'site.video.show', 'uses' => 'S
  /* MESSAGE */
 Route::post('/message/store', ['as' => 'site.message.store', 'uses' => 'Site\MessageController@store']);
 
- /* SUBSCRIBE */
+/* SUBSCRIBE */
 Route::post('/subscribe/store', ['as' => 'site.subscribe.store', 'uses' => 'Site\SubscribeController@store']);
 
 /* IMAGE */
@@ -41,3 +43,17 @@ route::get('/termos', ['as' => 'site.terms', 'uses' => 'Site\TermsController@ind
 require __DIR__ . '/auth.php';
 
 require __DIR__ . '/admin.php';
+
+require __DIR__ . '/agent/useragent.php';
+
+require __DIR__ . '/agent/dashboardagent.php';
+
+require __DIR__ . '/agent/saleagent.php';
+
+require __DIR__ . '/agent/saleagentgallery.php';
+
+require __DIR__ . '/agent/rentagent.php';
+
+require __DIR__ . '/agent/announceagent.php';
+
+require __DIR__ . '/agent/robberyagent.php';

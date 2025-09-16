@@ -1,8 +1,6 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Middleware\Administrador;
-
 
 /*
 |--------------------------------------------------------------------------
@@ -134,7 +132,7 @@ Route::middleware(['auth'])->group(function () {
     /* end */
 
     /* Message */
-    Route::get('admin/message/index', ['as' => 'admin.message.create', 'uses' => 'Admin\MessageController@index']);
+    Route::get('admin/message/index', ['as' => 'admin.message.index', 'uses' => 'Admin\MessageController@index']);
     Route::get('admin/message/show/{id}', ['as' => 'admin.message.show', 'uses' => 'Admin\MessageController@show']);
     Route::get('admin/message/delete/{id}', ['as' => 'admin.message.delete', 'uses' => 'Admin\MessageController@destroy']);
     /* end  */

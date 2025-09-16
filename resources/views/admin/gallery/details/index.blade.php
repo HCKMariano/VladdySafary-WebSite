@@ -51,7 +51,7 @@
                                             <div class="col-12 col-lg-10">
                                                 <div class="row align-items-center my-4">
                                                     <div class="col">
-                                                        <h2 class="page-title">Imagem</h2>
+                                                        <h3 class="page-title">Imagem</h3>
                                                     </div>
                                                 </div>
                                                 <div class="card-deck mb-4">
@@ -66,7 +66,7 @@
                                     </div>
                                 </div>
                             </div>
-                        </div>                      
+                        </div>                 
                     </div>
                 </div>
             </div>

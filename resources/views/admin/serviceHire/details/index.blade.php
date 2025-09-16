@@ -1,5 +1,5 @@
 @extends('layouts.merge.dashboard')
-@section('title', 'Aluguel de serviço - Detalhes')
+@section('title', 'Serviço de aluguel - Detalhes')
 
 @section('content')
 

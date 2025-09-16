@@ -3,7 +3,7 @@
     data-assets-path="../assets/" data-template="vertical-menu-template-free">
 
 <head>
-    <title>@yield('title', 'Vladdy Safary - Agência de Turismo, Transporte e Gestão de Acomodação')</title>
+    <title>@yield('title', 'Venda & Aluguel de locomotivas Qualificado')</title>
     @include('layouts._includes.dashboard.Header')
 </head>
 

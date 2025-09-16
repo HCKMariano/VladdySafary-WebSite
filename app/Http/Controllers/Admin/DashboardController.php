@@ -23,7 +23,7 @@ class DashboardController extends Controller
         $response['count_galleries'] = Gallery::count();
         $response['count_videos'] = Video::count();
         $response['count_subscribe'] = Subscribe::count();
-        $response['message'] = Message::where("state", 'Submetido')->count();
+        $response['count_message'] = Message::where("state", 'Submetido')->count();
         $response['data_message'] = Message::OrderBy('id', 'desc')->where("state", 'Submetido')->get();
         
         $jan = Log::where('USER_ID', Auth::user()->id)

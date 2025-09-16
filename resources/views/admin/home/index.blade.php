@@ -23,7 +23,7 @@
         <div class="layout-container">
             <!-- Layout container -->
             <div class="layout-page">
-                @include('layouts._includes.dashboard.NavbarSimple')
+                @include('layouts._includes.dashboard.NavbarHome')
 
                 <!-- Content wrapper -->
                 <div class="content-wrapper">
@@ -45,7 +45,7 @@
                                                     <i class="bx bx-dots-vertical-rounded"></i>
                                                 </button>
                                                 <div class="dropdown-menu dropdown-menu-end" aria-labelledby="cardOpt3">
-                                                    <a class="dropdown-item" href="{{ route('admin.user.index') }}">Ver
+                                                    <a class="dropdown-item" href="{{ route('admin.subscribe.index') }}">Ver
                                                         mais</a>
                                                 </div>
                                             </div>

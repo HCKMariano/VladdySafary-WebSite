@@ -19,10 +19,9 @@ class MessageController extends Controller
     public function index()
     {
         $response['data'] = Message::OrderBy('id', 'desc')->get();
-
-        $response['messaged'] = Message::where("state", 'Visto')->count();
-        $response['message'] = Message::where("state", 'Submetido')->count();
         
+        $response['message'] = Message::where("state", 'Submetido')->count();
+        $response['messaged'] = Message::where("state", 'Visto')->count();        
         $response['data_message'] = Message::OrderBy('id', 'desc')->where("state", 'Submetido')->get();
         return view('admin.message.list.index', $response);
     }
